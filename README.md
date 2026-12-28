@@ -20,6 +20,7 @@ can take apart, and helps an analyst investigate.**
 disables an account, isolates a host, or executes a command — least of all one
 suggested by a model.*
 
+
 </div>
 
 ---
@@ -67,7 +68,6 @@ The result is a system whose claims survive inspection — which is the property
 SOC tool most needs and least often has.
 
 ---
-
 
 ## Interface tour
 
